@@ -14,6 +14,10 @@
       "files": ["vitest.config.ts", "tsup.config.ts"],
       "env": { "node": true },
       "parserOptions": { "project": null }
+    },
+    {
+      "files": ["example/**/*.ts", "example/**/*.tsx"],
+      "parserOptions": { "project": ["./example/tsconfig.json"] }
     }
   ]
 }
