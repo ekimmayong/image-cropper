@@ -1,3 +1,4 @@
+# Dependencies
 node_modules/
 dist/
 
@@ -6,6 +7,9 @@ dist/
 coverage/
 .nyc_output/
 size-limit.json
+build/
+lib/
+out/
 
 # Logs
 npm-debug.log*
@@ -27,9 +31,20 @@ pnpm-debug.log*
 .cache/
 .tmp/
 .temp/
+tmp/
+temp/
 
 # Output
 *.log
 
 # Misc
 *.swp
+Thumbs.db
+
+# Example app specific ignores
+example/node_modules/
+example/dist/
+example/.expo/
+example/web-build/
+example/.DS_Store
+example/*.log
